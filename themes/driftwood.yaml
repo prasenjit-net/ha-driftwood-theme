@@ -1,11 +1,14 @@
 # ─────────────────────────────────────────────────────────────
-#  Driftwood — a warm, calm Home Assistant theme
+#  Driftwood theme pack for Home Assistant
 #  https://github.com/prasenjit-net/ha-driftwood-theme
 #
-#  Warm paper / charcoal neutrals, teal primary, amber accent.
-#  Light + dark modes (follows Auto / Light / Dark in your
-#  profile) and the 2026 form-field tokens so inputs don't turn
-#  white in dark mode.
+#  Themes in this file (each has light + dark modes):
+#   • Driftwood — warm paper / charcoal, teal primary, amber accent
+#   • Gecko     — flat and hard-edged, inspired by Greptile's brand
+#                 palette (not affiliated with or endorsed by Greptile)
+#
+#  Both set the 2026 form-field tokens so inputs don't turn white
+#  in dark mode.
 # ─────────────────────────────────────────────────────────────
 
 Driftwood:
@@ -118,3 +121,132 @@ Driftwood:
       ha-color-form-background: "#2B2825"
       ha-color-form-background-hover: "#34302C"
       ha-color-form-background-disabled: "#1D1B18"
+
+# ─────────────────────────────────────────────────────────────
+#  Gecko — palette and type from greptile.com/design: True Black,
+#  Greptile Green, Gecko lime, Basalt, Sandbank, Tree Frog, Newt,
+#  Bloom, Pond and Sky; DM Sans + Space Mono (see README to load
+#  the fonts). Not affiliated with or endorsed by Greptile.
+# ─────────────────────────────────────────────────────────────
+
+Gecko:
+  # ── Typography (falls back to Roboto if fonts aren't loaded) ─
+  primary-font-family: "'DM Sans', Roboto, 'Helvetica Neue', sans-serif"
+  paper-font-common-base_-_font-family: "var(--primary-font-family)"
+  ha-font-family-body: "'DM Sans', Roboto, 'Helvetica Neue', sans-serif"
+  ha-font-family-heading: "'DM Sans', Roboto, 'Helvetica Neue', sans-serif"
+  ha-font-family-code: "'Space Mono', 'Roboto Mono', monospace"
+  code-font-family: "'Space Mono', 'Roboto Mono', monospace"
+
+  # ── Shape: flat and hard-edged ─────────────────────────────
+  ha-card-border-radius: "4px"
+  ha-card-border-width: "1px"
+  ha-card-box-shadow: "none"
+  ha-dialog-border-radius: "6px"
+
+  modes:
+    # ═════════════════════════ LIGHT ═════════════════════════
+    light:
+      # Brand
+      primary-color: "#0A7F55"           # Greptile Green, deepened for contrast on white
+      light-primary-color: "#C5FFD6"     # Lichen
+      dark-primary-color: "#075C3D"
+      text-primary-color: "#FEFEFE"      # White
+      accent-color: "#756CF5"            # Tree Frog
+
+      # Backgrounds & surfaces
+      primary-background-color: "#EEEEEE"    # Sandbank
+      secondary-background-color: "#E4E4E4"
+      card-background-color: "#FEFEFE"       # White
+      ha-card-background: "#FEFEFE"
+      ha-dialog-surface-background: "#FEFEFE"
+      code-editor-background-color: "#F6F6F6"
+      table-row-background-color: "#FEFEFE"
+      table-row-alternative-background-color: "#F6F6F6"
+
+      # Text
+      primary-text-color: "#2A2A2A"      # True Black
+      secondary-text-color: "#64627A"    # Basalt, lifted
+      disabled-text-color: "#A3A3A3"
+
+      # Lines
+      divider-color: "rgba(42, 42, 42, 0.10)"
+      ha-card-border-color: "#D6D6D6"    # Eggshell
+
+      # Icons & states
+      state-icon-color: "#3D3B4F"        # Basalt
+      state-light-active-color: "#86A000"    # Gecko, deepened
+      state-climate-heat-color: "#E8603A"    # Newt, deepened
+      state-climate-cool-color: "#5882FF"    # Pond
+      state-climate-auto-color: "#0A7F55"
+      success-color: "#0A7F55"
+      warning-color: "#E8603A"
+      error-color: "#D93F3F"
+      info-color: "#5882FF"
+
+      # Header & sidebar
+      app-header-background-color: "#EEEEEE"
+      app-header-text-color: "#2A2A2A"
+      sidebar-background-color: "#FEFEFE"
+      sidebar-text-color: "#2A2A2A"
+      sidebar-icon-color: "#64627A"
+      sidebar-selected-icon-color: "#0A7F55"
+      sidebar-selected-text-color: "#0A7F55"
+
+      # Form fields (2026 frontend tokens)
+      ha-color-form-background: "#F3F3F3"
+      ha-color-form-background-hover: "#EAEAEA"
+      ha-color-form-background-disabled: "#F6F6F6"
+
+    # ═════════════════════════ DARK ══════════════════════════
+    dark:
+      # Brand
+      primary-color: "#28E99F"           # Greptile Green
+      light-primary-color: "#1C4A39"
+      dark-primary-color: "#C5FFD6"      # Lichen
+      text-primary-color: "#2A2A2A"      # True Black on green
+      accent-color: "#DAFF01"            # Gecko
+
+      # Backgrounds & surfaces
+      primary-background-color: "#232323"
+      secondary-background-color: "#303030"
+      card-background-color: "#2A2A2A"      # True Black
+      ha-card-background: "#2A2A2A"
+      ha-dialog-surface-background: "#2F2F2F"
+      code-editor-background-color: "#1E1E1E"
+      table-row-background-color: "#2A2A2A"
+      table-row-alternative-background-color: "#2F2F2F"
+
+      # Text
+      primary-text-color: "#FEFEFE"      # White
+      secondary-text-color: "#A6A6A6"
+      disabled-text-color: "#6B6B6B"
+
+      # Lines
+      divider-color: "rgba(214, 214, 214, 0.10)"
+      ha-card-border-color: "#3D3B4F"    # Basalt
+
+      # Icons & states
+      state-icon-color: "#D6D6D6"        # Eggshell
+      state-light-active-color: "#DAFF01"    # Gecko
+      state-climate-heat-color: "#FF7F59"    # Newt
+      state-climate-cool-color: "#71ADFF"    # Sky
+      state-climate-auto-color: "#28E99F"
+      success-color: "#28E99F"
+      warning-color: "#FF7F59"           # Newt
+      error-color: "#FF6D6D"             # Bloom
+      info-color: "#71ADFF"              # Sky
+
+      # Header & sidebar
+      app-header-background-color: "#232323"
+      app-header-text-color: "#FEFEFE"
+      sidebar-background-color: "#1E1E1E"
+      sidebar-text-color: "#FEFEFE"
+      sidebar-icon-color: "#A6A6A6"
+      sidebar-selected-icon-color: "#28E99F"
+      sidebar-selected-text-color: "#28E99F"
+
+      # Form fields (2026 frontend tokens)
+      ha-color-form-background: "#333333"
+      ha-color-form-background-hover: "#3B3B3B"
+      ha-color-form-background-disabled: "#262626"
