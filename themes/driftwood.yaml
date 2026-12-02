@@ -1,0 +1,120 @@
+# ─────────────────────────────────────────────────────────────
+#  Driftwood — a warm, calm Home Assistant theme
+#  https://github.com/prasenjit-net/ha-driftwood-theme
+#
+#  Warm paper / charcoal neutrals, teal primary, amber accent.
+#  Light + dark modes (follows Auto / Light / Dark in your
+#  profile) and the 2026 form-field tokens so inputs don't turn
+#  white in dark mode.
+# ─────────────────────────────────────────────────────────────
+
+Driftwood:
+  # ── Shape & spacing (shared) ───────────────────────────────
+  ha-card-border-radius: "18px"
+  ha-card-border-width: "1px"
+  ha-dialog-border-radius: "24px"
+
+  # ── Status colors (shared) ─────────────────────────────────
+  success-color: "#4E9F6B"
+  warning-color: "#E0913A"
+  error-color: "#D2553F"
+  info-color: "#4A90C8"
+
+  # ── Entity state colors (shared) ───────────────────────────
+  state-light-active-color: "#F2A541"
+  state-climate-heat-color: "#E07A3A"
+  state-climate-cool-color: "#4A9FD8"
+  state-climate-auto-color: "#4E9F6B"
+
+  modes:
+    # ═════════════════════════ LIGHT ═════════════════════════
+    light:
+      # Brand
+      primary-color: "#1F7A6E"
+      light-primary-color: "#CFE7E2"
+      dark-primary-color: "#155A51"
+      text-primary-color: "#FFFFFF"
+      accent-color: "#C9771F"
+
+      # Backgrounds & surfaces
+      primary-background-color: "#F4F1EC"
+      secondary-background-color: "#EAE5DD"
+      card-background-color: "#FFFDF9"
+      ha-card-background: "#FFFDF9"
+      ha-dialog-surface-background: "#FFFDF9"
+      code-editor-background-color: "#FBF8F3"
+      table-row-background-color: "#FFFDF9"
+      table-row-alternative-background-color: "#F7F3ED"
+
+      # Text
+      primary-text-color: "#2A2622"
+      secondary-text-color: "#6E665D"
+      disabled-text-color: "#A9A096"
+
+      # Lines & depth
+      divider-color: "rgba(42, 38, 34, 0.10)"
+      ha-card-border-color: "rgba(42, 38, 34, 0.08)"
+      ha-card-box-shadow: "0 1px 2px rgba(42, 38, 34, 0.04), 0 4px 16px rgba(42, 38, 34, 0.06)"
+
+      # Icons
+      state-icon-color: "#7A7066"
+
+      # Header & sidebar
+      app-header-background-color: "#F4F1EC"
+      app-header-text-color: "#2A2622"
+      sidebar-background-color: "#EDE8E0"
+      sidebar-text-color: "#2A2622"
+      sidebar-icon-color: "#6E665D"
+      sidebar-selected-icon-color: "#1F7A6E"
+      sidebar-selected-text-color: "#1F7A6E"
+
+      # Form fields (2026 frontend tokens)
+      ha-color-form-background: "#F0EBE3"
+      ha-color-form-background-hover: "#E8E2D8"
+      ha-color-form-background-disabled: "#F4F1EC"
+
+    # ═════════════════════════ DARK ══════════════════════════
+    dark:
+      # Brand
+      primary-color: "#4FBFAE"
+      light-primary-color: "#1E3A36"
+      dark-primary-color: "#7FD3C6"
+      text-primary-color: "#10201D"
+      accent-color: "#E0913A"
+
+      # Backgrounds & surfaces
+      primary-background-color: "#171513"
+      secondary-background-color: "#211E1B"
+      card-background-color: "#22201D"
+      ha-card-background: "#22201D"
+      ha-dialog-surface-background: "#272421"
+      code-editor-background-color: "#1D1B18"
+      table-row-background-color: "#22201D"
+      table-row-alternative-background-color: "#262320"
+
+      # Text
+      primary-text-color: "#ECE6DE"
+      secondary-text-color: "#A39A8F"
+      disabled-text-color: "#6B645C"
+
+      # Lines & depth
+      divider-color: "rgba(236, 230, 222, 0.08)"
+      ha-card-border-color: "rgba(236, 230, 222, 0.06)"
+      ha-card-box-shadow: "0 1px 2px rgba(0, 0, 0, 0.30), 0 6px 20px rgba(0, 0, 0, 0.25)"
+
+      # Icons
+      state-icon-color: "#B3A99D"
+
+      # Header & sidebar
+      app-header-background-color: "#171513"
+      app-header-text-color: "#ECE6DE"
+      sidebar-background-color: "#1B1917"
+      sidebar-text-color: "#ECE6DE"
+      sidebar-icon-color: "#A39A8F"
+      sidebar-selected-icon-color: "#4FBFAE"
+      sidebar-selected-text-color: "#4FBFAE"
+
+      # Form fields (2026 frontend tokens)
+      ha-color-form-background: "#2B2825"
+      ha-color-form-background-hover: "#34302C"
+      ha-color-form-background-disabled: "#1D1B18"
