@@ -6,6 +6,8 @@
 #   • Driftwood — warm paper / charcoal, teal primary, amber accent
 #   • Gecko     — flat and hard-edged, inspired by Greptile's brand
 #                 palette (not affiliated with or endorsed by Greptile)
+#   • Canopy    — colorful and modern, jungle-inspired, with a soft
+#                 glow behind dashboards
 #
 #  Both set the 2026 form-field tokens so inputs don't turn white
 #  in dark mode.
@@ -250,3 +252,162 @@ Gecko:
       ha-color-form-background: "#333333"
       ha-color-form-background-hover: "#3B3B3B"
       ha-color-form-background-disabled: "#262626"
+
+# ─────────────────────────────────────────────────────────────
+#  Canopy — colorful, modern, jungle-inspired
+#  Six accents picked in OKLCH at the same lightness and
+#  intensity so they sit together: Parrot green, Lagoon blue,
+#  Orchid, Hibiscus, Mango and Banana, over leaf-tinted
+#  neutrals. Dashboards get a soft canopy glow background.
+# ─────────────────────────────────────────────────────────────
+
+Canopy:
+  # ── Shape: soft and modern ─────────────────────────────────
+  ha-card-border-radius: "22px"
+  ha-card-border-width: "1px"
+  ha-dialog-border-radius: "28px"
+
+  modes:
+    # ═════════════════════════ LIGHT ═════════════════════════
+    light:
+      # Brand
+      primary-color: "#038433"           # Parrot
+      light-primary-color: "#CDEFD7"
+      dark-primary-color: "#02662A"
+      text-primary-color: "#FFFFFF"
+      accent-color: "#9943A6"            # Orchid
+
+      # Backgrounds & surfaces
+      primary-background-color: "#EEF9F2"
+      secondary-background-color: "#E3F1E8"
+      lovelace-background: >-
+        radial-gradient(ellipse at 0% 0%, rgba(59, 213, 100, 0.18) 0%, transparent 50%),
+        radial-gradient(ellipse at 100% 0%, rgba(3, 199, 245, 0.14) 0%, transparent 45%),
+        radial-gradient(ellipse at 100% 100%, rgba(238, 131, 254, 0.12) 0%, transparent 50%),
+        radial-gradient(ellipse at 0% 100%, rgba(254, 152, 35, 0.10) 0%, transparent 45%),
+        #EEF9F2
+      card-background-color: "#FCFFFD"
+      ha-card-background: "#FCFFFD"
+      ha-dialog-surface-background: "#FCFFFD"
+      code-editor-background-color: "#F6FCF8"
+      table-row-background-color: "#FCFFFD"
+      table-row-alternative-background-color: "#F3FAF5"
+
+      # Text
+      primary-text-color: "#0B2819"
+      secondary-text-color: "#486252"
+      disabled-text-color: "#92A399"
+
+      # Lines & depth
+      divider-color: "rgba(11, 40, 25, 0.09)"
+      ha-card-border-color: "rgba(11, 40, 25, 0.07)"
+      ha-card-box-shadow: "0 1px 2px rgba(11, 40, 25, 0.05), 0 8px 24px rgba(3, 132, 51, 0.08)"
+
+      # Status
+      success-color: "#038433"           # Parrot
+      warning-color: "#9E5A03"           # Mango
+      error-color: "#BB3546"             # Hibiscus
+      info-color: "#047996"              # Lagoon
+
+      # Icons & entity states
+      state-icon-color: "#2F503D"
+      state-light-active-color: "#9E5A03"            # Mango
+      state-switch-active-color: "#038433"           # Parrot
+      state-fan-active-color: "#047996"              # Lagoon
+      state-cover-active-color: "#9943A6"            # Orchid
+      state-media_player-active-color: "#9943A6"     # Orchid
+      state-vacuum-active-color: "#047996"           # Lagoon
+      state-binary_sensor-active-color: "#9E5A03"    # Mango
+      state-lock-locked-color: "#038433"             # Parrot
+      state-lock-unlocked-color: "#BB3546"           # Hibiscus
+      state-climate-heat-color: "#BB3546"            # Hibiscus
+      state-climate-cool-color: "#047996"            # Lagoon
+      state-climate-auto-color: "#038433"            # Parrot
+      state-climate-dry-color: "#9E5A03"             # Mango
+      state-climate-fan_only-color: "#047996"        # Lagoon
+
+      # Header & sidebar
+      app-header-background-color: "#EEF9F2"
+      app-header-text-color: "#0B2819"
+      sidebar-background-color: "#F6FCF8"
+      sidebar-text-color: "#0B2819"
+      sidebar-icon-color: "#486252"
+      sidebar-selected-icon-color: "#038433"
+      sidebar-selected-text-color: "#038433"
+
+      # Form fields (2026 frontend tokens)
+      ha-color-form-background: "#E9F3ED"
+      ha-color-form-background-hover: "#E0EDE5"
+      ha-color-form-background-disabled: "#F2F7F4"
+
+    # ═════════════════════════ DARK ══════════════════════════
+    dark:
+      # Brand
+      primary-color: "#3BD564"           # Parrot
+      light-primary-color: "#1A4A2A"
+      dark-primary-color: "#8BEBA2"
+      text-primary-color: "#091A11"      # deep leaf on bright green
+      accent-color: "#EE83FE"            # Orchid
+
+      # Backgrounds & surfaces
+      primary-background-color: "#091A11"
+      secondary-background-color: "#0F2117"
+      lovelace-background: >-
+        radial-gradient(ellipse at 0% 0%, rgba(59, 213, 100, 0.16) 0%, transparent 50%),
+        radial-gradient(ellipse at 100% 0%, rgba(3, 199, 245, 0.12) 0%, transparent 45%),
+        radial-gradient(ellipse at 100% 100%, rgba(238, 131, 254, 0.11) 0%, transparent 50%),
+        radial-gradient(ellipse at 0% 100%, rgba(254, 152, 35, 0.08) 0%, transparent 45%),
+        #091A11
+      card-background-color: "#12271B"
+      ha-card-background: "#12271B"
+      ha-dialog-surface-background: "#172C20"
+      code-editor-background-color: "#0C1C13"
+      table-row-background-color: "#12271B"
+      table-row-alternative-background-color: "#152B1F"
+
+      # Text
+      primary-text-color: "#EAF7EF"
+      secondary-text-color: "#A6BFAF"
+      disabled-text-color: "#63776B"
+
+      # Lines & depth
+      divider-color: "rgba(234, 247, 239, 0.08)"
+      ha-card-border-color: "rgba(234, 247, 239, 0.07)"
+      ha-card-box-shadow: "0 1px 2px rgba(0, 0, 0, 0.30), 0 10px 30px rgba(0, 0, 0, 0.30)"
+
+      # Status
+      success-color: "#3BD564"           # Parrot
+      warning-color: "#FE9823"           # Mango
+      error-color: "#FF8E93"             # Hibiscus
+      info-color: "#03C7F5"              # Lagoon
+
+      # Icons & entity states
+      state-icon-color: "#C2D7CA"
+      state-light-active-color: "#F2C50E"            # Banana
+      state-switch-active-color: "#3BD564"           # Parrot
+      state-fan-active-color: "#03C7F5"              # Lagoon
+      state-cover-active-color: "#EE83FE"            # Orchid
+      state-media_player-active-color: "#EE83FE"     # Orchid
+      state-vacuum-active-color: "#03C7F5"           # Lagoon
+      state-binary_sensor-active-color: "#FE9823"    # Mango
+      state-lock-locked-color: "#3BD564"             # Parrot
+      state-lock-unlocked-color: "#FF8E93"           # Hibiscus
+      state-climate-heat-color: "#FE9823"            # Mango
+      state-climate-cool-color: "#03C7F5"            # Lagoon
+      state-climate-auto-color: "#3BD564"            # Parrot
+      state-climate-dry-color: "#F2C50E"             # Banana
+      state-climate-fan_only-color: "#03C7F5"        # Lagoon
+
+      # Header & sidebar
+      app-header-background-color: "#091A11"
+      app-header-text-color: "#EAF7EF"
+      sidebar-background-color: "#06150D"
+      sidebar-text-color: "#EAF7EF"
+      sidebar-icon-color: "#A6BFAF"
+      sidebar-selected-icon-color: "#3BD564"
+      sidebar-selected-text-color: "#3BD564"
+
+      # Form fields (2026 frontend tokens)
+      ha-color-form-background: "#1F3327"
+      ha-color-form-background-hover: "#253B2E"
+      ha-color-form-background-disabled: "#131D17"
